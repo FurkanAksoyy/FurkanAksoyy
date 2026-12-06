@@ -177,8 +177,9 @@ def section_head(name, t):
 
 
 for name, t in THEMES.items():
-    for fn, f in [("header", header_wide), ("header-narrow", header_narrow),
-                  ("coda", coda_wide), ("coda-narrow", coda_narrow)]:
+    # GitHub's theme switcher ignores max-width in <picture> media queries,
+    # so only the wide layouts are used. The narrow builders are kept for reference.
+    for fn, f in [("header", header_wide), ("coda", coda_wide)]:
         open(f"{OUT}/{fn}-{name}.svg", "w").write(f(t))
     for s in SECTIONS:
         open(f"{OUT}/h-{s.lower()}-{name}.svg", "w").write(section_head(s, t))

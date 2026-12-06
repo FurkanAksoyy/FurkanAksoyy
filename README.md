@@ -1,6 +1,4 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header-narrow-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/header-narrow-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <img src="./assets/header-light.svg" width="100%" alt="Furkan Aksoy, software engineer, Maltepe University 2026, Istanbul. A Turkish sentence glossed word by word: Türkçe soruları SQL'e çeviren sistemler kuruyorum. I build systems that turn Turkish questions into SQL." />
 </picture>
@@ -68,8 +66,6 @@ I was president of Anka Yazılım Kulübü at Maltepe. The club had over 100 mem
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/coda-narrow-dark.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/coda-narrow-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./assets/coda-dark.svg" />
   <img src="./assets/coda-light.svg" width="100%" alt="Boş zamanımda satranç oynar, felsefe okurum. In my free time I play chess and read philosophy. Abbreviations: 1SG first person singular, ACC accusative, AOR aorist, DAT dative, LOC locative, PL plural, POSS possessive, PROG progressive, PTCP participle." />
 </picture>
