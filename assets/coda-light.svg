@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-label="Boş zamanımda satranç oynar, felsefe okurum. In my free time I play chess and read philosophy.">
+<style>
+text { font-family: Georgia, Gelasio, Cambria, 'Times New Roman', serif; fill: #1f2328; }
+.name { font-size: 42px; }
+.meta { font-size: 13.5px; fill: #59636e; letter-spacing: 1.6px; }
+.num { font-size: 19px; fill: #59636e; }
+.src { font-size: 23px; font-style: italic; }
+.gl { font-size: 17px; }
+.sc { font-variant: small-caps; letter-spacing: .5px; }
+.tr { font-size: 18px; fill: #59636e; }
+.foot { font-size: 14px; fill: #59636e; }
+.foot .sc { fill: #1f2328; }
+.foot.big { font-size: 15.5px; }
+.head { font-size: 15px; letter-spacing: 2.6px; fill: #1f2328; }
+</style>
+<line x1="2" y1="14" x2="958" y2="14" stroke="#d1d9e0"/>
+<text x="2" y="60" class="num">(2)</text>
+<text x="56" y="60" class="src">Boş</text>
+<text x="56" y="89" class="gl">free</text>
+<text x="122" y="60" class="src">zaman<tspan fill="#a0412a">-</tspan>ım<tspan fill="#a0412a">-</tspan>da</text>
+<text x="122" y="89" class="gl">time<tspan fill="#a0412a">-</tspan><tspan class="sc">1sg</tspan><tspan class="sc">.</tspan><tspan class="sc">poss</tspan><tspan fill="#a0412a">-</tspan><tspan class="sc">loc</tspan></text>
+<text x="297" y="60" class="src">satranç</text>
+<text x="297" y="89" class="gl">chess</text>
+<text x="407" y="60" class="src">oyna<tspan fill="#a0412a">-</tspan>r,</text>
+<text x="407" y="89" class="gl">play<tspan fill="#a0412a">-</tspan><tspan class="sc">aor</tspan></text>
+<text x="515" y="60" class="src">felsefe</text>
+<text x="515" y="89" class="gl">philosophy</text>
+<text x="629" y="60" class="src">oku<tspan fill="#a0412a">-</tspan>r<tspan fill="#a0412a">-</tspan>um.</text>
+<text x="629" y="89" class="gl">read<tspan fill="#a0412a">-</tspan><tspan class="sc">aor</tspan><tspan fill="#a0412a">-</tspan><tspan class="sc">1sg</tspan></text>
+<text x="56" y="126" class="tr">‘In my free time I play chess and read philosophy.’</text>
+<text x="2" y="164" class="foot"><tspan class="sc">abbreviations</tspan></text>
+<text x="2" y="186" class="foot"><tspan class="sc">1sg</tspan> first person singular · <tspan class="sc">acc</tspan> accusative · <tspan class="sc">aor</tspan> aorist · <tspan class="sc">dat</tspan> dative · <tspan class="sc">loc</tspan> locative · <tspan class="sc">pl</tspan> plural · <tspan class="sc">poss</tspan> possessive · <tspan class="sc">prog</tspan> progressive · <tspan class="sc">ptcp</tspan> participle</text>
+</svg>

@@ -1,92 +1,75 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg" />
-  <img src="./assets/profile-header.svg" alt="Furkan Aksoy. Software engineer in Istanbul working on Text-to-SQL, backend systems, and applied AI." width="100%" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/header-narrow-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/header-narrow-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img src="./assets/header-light.svg" width="100%" alt="Furkan Aksoy, software engineer, Maltepe University 2026, Istanbul. A Turkish sentence glossed word by word: Türkçe soruları SQL'e çeviren sistemler kuruyorum. I build systems that turn Turkish questions into SQL." />
 </picture>
 
-<p align="center">
-  <a href="https://chartezian.com">Building Chartezian</a> ·
-  <a href="https://www.linkedin.com/in/furkanaksoy-dev/">LinkedIn</a> ·
-  <a href="mailto:furkanaksoy178@gmail.com">Email</a>
-</p>
+Turkish packs a whole clause into one word, which makes Turkish questions hard to turn into SQL. My work covers three parts of that problem. My systems find the right tables in a large schema, generate SQL that is safe to run, and check that the numbers a model reports match what the database returned.
 
-I'm a Software Engineering graduate from Maltepe University, based in Istanbul. I work on AI applications, Text-to-SQL, and backend systems, mostly with Python, Java, Spring Boot, and React.
-
-I'm especially interested in what happens between a question and an answer: finding the right database context, generating SQL, checking the result, and making it understandable. I also enjoy building the APIs and interfaces around that process.
-
-## Selected work
-
-<p align="center">
-  <a href="https://chartezian.com"><img src="./assets/project-chartezian.svg" width="400" alt="Chartezian: natural language analytics over relational databases. My work includes architecture, retrieval, SQL validation, backend, and visualization. Supported by TÜBİTAK 2209-B and 1002-A. Open platform." /></a>
-  <a href="https://vusexplain.vercel.app/"><img src="./assets/project-vus-explain.svg" width="400" alt="VUS-Explain: explainable genetic variant interpretation. CureCode team captain, contributing to AI modeling and explainability. Third place, TEKNOFEST 2026 AI in Healthcare, University and Above. Open interface demo." /></a>
-  <a href="https://bio-node.vercel.app/"><img src="./assets/project-bionode.svg" width="400" alt="BioNode: bioacoustic monitoring concept for biodiversity and threat detection. I worked on acoustic architecture, website, and dashboard. First among 153 teams at the Climate Ideathon. Open prototype." /></a>
-  <a href="https://github.com/FurkanAksoyy/GuardBoxAndroidApp"><img src="./assets/project-guardbox.svg" width="400" alt="GuardBox: IoT parcel security with remote access and tamper alerts. I developed the Kotlin Android app and Firebase integration. Explore Android source code." /></a>
-</p>
-
-Chartezian is supported by **TÜBİTAK 2209-B & 1002-A**, with **Token Financial Technologies** as the industrial partner. VUS-Explain and BioNode link to demo interfaces.
-
-## Code you can explore
-
-- **[EGAR](https://github.com/FurkanAksoyy/egar)**: deterministic checks for numerical claims in Turkish LLM-generated insights over SQL results. Includes the verifier, evaluation scripts, and controlled data.
-- **[UnstructIQ](https://github.com/FurkanAksoyy/UnstructIQ)**: data cleaning, analysis, and AI-assisted visualization with FastAPI and React.
-- **[Graduate Thesis System](https://github.com/FurkanAksoyy/Graduate-Thesis-System)**: a Django application for thesis search, submission, and management with a relational database.
-
-## My toolkit
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,kotlin,c&amp;theme=dark" alt="Python, Java, JavaScript, TypeScript, Kotlin, and C" width="330" />
-
-### Backend & web
-
-<img src="https://skillicons.dev/icons?i=spring,fastapi,django,react,nodejs&amp;theme=dark" alt="Spring Boot, FastAPI, Django, React, and Node.js" width="275" />
-
-### AI & data
-
-<img src="https://skillicons.dev/icons?i=tensorflow,postgres&amp;theme=dark" alt="TensorFlow and PostgreSQL" width="110" />
-
-SQL · Pandas · NumPy · LLM APIs · RAG · Text-to-SQL · Result validation
-
-### Tools & platforms
-
-<img src="https://skillicons.dev/icons?i=git,docker,linux,firebase,aws&amp;theme=dark" alt="Git, Docker, Linux, Firebase, and AWS" width="275" />
-
-## GitHub, at a glance
-
-<p align="center">
-  <img width="420" src="./assets/activity.svg" alt="Furkan's public GitHub activity statistics" />
-  <img width="420" src="./assets/github-languages.svg?v=3" alt="Language distribution across public repositories" />
-</p>
-
-<sub>Public repository snapshots, updated by GitHub Actions. Language shares reflect code volume; private project code is not included.</sub>
-
-## Research & community
-
-Alongside development, I've co-authored research on Text-to-SQL, privacy, and explainable AI. I also led **Anka Yazılım Kulübü**, a community of **100+ members**, and helped organize **20 events**.
-
-<details>
-<summary><strong>Research & publications</strong></summary>
+I graduated in Software Engineering from Maltepe University in June 2026, and I'm an AI Fellow at the Google AI & Technology Academy. I'm looking for backend or applied AI roles, and I'm applying to master's programs in AI. You can reach me by [email](mailto:furkanaksoy178@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/furkanaksoy-dev/).
 
 <br />
 
-- **ICADA 2026**: *Fusion-Ranked Evidence Selection and Multi-Model Arbitration for Turkish Natural Language Analytics over Relational Schemas*. Furkan Aksoy and Emre Atlıer Olca. Proceedings, pp. 272–275. [Full proceedings](https://drive.google.com/file/d/1ddtotSwaj-MbGarNRU5rP3663vyJi7HO/view).
-- **ICENSTED 2026**: *BIFOCAL-DSS: An Explainable LSTM-Based Dual-Score Decision Support Framework for Proactive Dead Stock Risk Management in E-Commerce*. Furkan Aksoy and Emre Atlıer Olca. [Full proceedings](https://icensted.com/documents/ICENSTED_2026_Proceedings_Book.pdf).
-- **IDAP 2026**: *Privacy at No Accuracy Cost: Reversible, Checksum-Aware PII Masking for Turkish Text-to-SQL*. Furkan Aksoy and Emre Olca. Presented at IDAP 2026; forwarded to IEEE for publication processing, with IEEE Xplore publication pending as of October 25, 2026.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-work-dark.svg" />
+  <img src="./assets/h-work-light.svg" alt="Work" />
+</picture>
 
-</details>
+**[Chartezian](https://chartezian.com)** &nbsp; *2025– · live*<br />
+You ask a question in Turkish and get the SQL, the result and a chart back. I designed and built all of it, including schema retrieval, SQL validation, the backend and the charts. Every query runs read-only, and personal data is masked before it reaches a model. It gets 70% execution accuracy on the public TURSpider benchmark, and 93% on a domain database with a curated semantic registry. It started as my graduation project and is now built with Token Financial Technologies, funded by two grants from TÜBİTAK, Türkiye's national research agency.<br />
+*FastAPI · React · PostgreSQL · Qdrant · LangGraph*
 
-<details>
-<summary><strong>Beyond the code</strong></summary>
+**[EGAR](https://github.com/FurkanAksoyy/egar)** &nbsp; *2026 · open source*<br />
+When an LLM writes a Turkish summary of a SQL result, EGAR checks its numbers. It computes the actual statistics of the result and gives them to the model before it writes. Then it checks every number in the summary against them, and it handles negation and Turkish suffixes. It makes no model calls and takes about a millisecond per summary. The repo has the corpus, the verifier and the evaluation scripts.
+
+**[VUS-Explain](https://vusexplain.vercel.app)** &nbsp; *2026 · 3rd in Türkiye*<br />
+It classifies missense genetic variants across four genomic panels and explains each call. I captained team CureCode and built a boosted-tree ensemble that abstains when it is unsure and uses SHAP for the explanations. We placed third in the TEKNOFEST 2026 AI in Health competition.
+
+**[BioNode](https://bio-node.vercel.app)** &nbsp; *2026 · 1st of 153 teams*<br />
+Forest monitoring that listens for illegal logging and gunshots and flags wildfire risk. I owned the edge AI architecture. Small models on the sensor nodes send 40-byte events over LoRa instead of raw audio.
+
+**CODEXIST** &nbsp; *2025 · internship*<br />
+I built and deployed a Turkish Text-to-SQL pipeline with hybrid schema retrieval and checks before anything runs. It reached 87% execution accuracy on an internal benchmark.
+
+Also on GitHub:
+
+- [NearPoint](https://github.com/FurkanAksoyy/NearPoint), a places app with a Spring Boot API and a React PWA, containerized and tested in CI.
+- [TenderNet](https://github.com/FurkanAksoyy/TenderNet), data and code for a paper I wrote with Arda Şimşek on 9,991 public IT contracts from Türkiye's e‑procurement platform.
+- [tr-llm-turkce-performans-analizi](https://github.com/FurkanAksoyy/tr-llm-turkce-performans-analizi), 500 questions testing how five LLMs handle Turkish spelling, grammar and reasoning.
+- [UnstructIQ](https://github.com/FurkanAksoyy/UnstructIQ) for cleaning and charting messy data, and [GuardBox](https://github.com/FurkanAksoyy/GuardBoxAndroidApp), the Kotlin app for an IoT parcel box.
 
 <br />
 
-I served as president of **Anka Yazılım Kulübü**, reorganizing the club into dedicated teams and working with a community of over 100 members to organize 20 events. These included an AI Summit, technical training, career talks, and alumni gatherings.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-papers-dark.svg" />
+  <img src="./assets/h-papers-light.svg" alt="Papers" />
+</picture>
 
-At **GDG on Campus Maltepe University**, I led the Project & Education team, taught introductory machine learning and SQL, and organized exam preparation sessions. I also served as vice president of the university's **TEKNOFEST Club**, helping with its structure, events, and student mentoring.
+Aksoy, Furkan & Emre Atlıer Olca. 2026. Fusion-ranked evidence selection and multi-model arbitration for Turkish natural language analytics over relational schemas. In *ICADA 2026*, 295–298. [pdf](https://drive.google.com/file/d/1ddtotSwaj-MbGarNRU5rP3663vyJi7HO/view)
 
-[Anka Yazılım Kulübü](https://ankayazilimkulubu.com) · [Medium](https://medium.com/@furkanaksoyy) · [Substack](https://furkanaksoyy.substack.com)
+Aksoy, Furkan & Emre Atlıer Olca. 2026. Privacy at no accuracy cost: Reversible, checksum-aware PII masking for Turkish Text-to-SQL. In *IDAP 2026*, 1–8. IEEE.
 
-</details>
+Aksoy, Furkan & Emre Atlıer Olca. 2026. BIFOCAL-DSS: An explainable LSTM-based dual-score decision support framework for proactive dead stock risk management in e-commerce. In *ICENSTED 2026*, 581–591. [pdf](https://icensted.com/documents/ICENSTED_2026_Proceedings_Book.pdf)
 
----
+<br />
 
-**Interested in AI, Text-to-SQL, or backend development?** [Let's talk.](https://www.linkedin.com/in/furkanaksoy-dev/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-community-dark.svg" />
+  <img src="./assets/h-community-light.svg" alt="Community" />
+</picture>
+
+I was president of Anka Yazılım Kulübü at Maltepe. The club had over 100 members. We split it into proper teams and ran 20 events, including an AI summit. I was also vice president of the university's TEKNOFEST club and led its perception team for the unmanned ground vehicle competition. We ran YOLO on a Jetson Orin NX. At GDG on Campus I led the project and education team and taught intro ML and SQL.
+
+<br />
+
+[Email](mailto:furkanaksoy178@gmail.com) · [LinkedIn](https://www.linkedin.com/in/furkanaksoy-dev/) · [Medium](https://medium.com/@furkanaksoyy) · [Substack](https://furkanaksoyy.substack.com) · [Anka Yazılım Kulübü](https://ankayazilimkulubu.com)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/coda-narrow-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/coda-narrow-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coda-dark.svg" />
+  <img src="./assets/coda-light.svg" width="100%" alt="Boş zamanımda satranç oynar, felsefe okurum. In my free time I play chess and read philosophy. Abbreviations: 1SG first person singular, ACC accusative, AOR aorist, DAT dative, LOC locative, PL plural, POSS possessive, PROG progressive, PTCP participle." />
+</picture>

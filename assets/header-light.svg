@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" aria-label="Furkan Aksoy. Türkçe soruları SQL&#x27;e çeviren sistemler kuruyorum. I build systems that turn Turkish questions into SQL.">
+<style>
+text { font-family: Georgia, Gelasio, Cambria, 'Times New Roman', serif; fill: #1f2328; }
+.name { font-size: 42px; }
+.meta { font-size: 13.5px; fill: #59636e; letter-spacing: 1.6px; }
+.num { font-size: 19px; fill: #59636e; }
+.src { font-size: 23px; font-style: italic; }
+.gl { font-size: 17px; }
+.sc { font-variant: small-caps; letter-spacing: .5px; }
+.tr { font-size: 18px; fill: #59636e; }
+.foot { font-size: 14px; fill: #59636e; }
+.foot .sc { fill: #1f2328; }
+.foot.big { font-size: 15.5px; }
+.head { font-size: 15px; letter-spacing: 2.6px; fill: #1f2328; }
+</style>
+<text x="2" y="68" class="name">Furkan Aksoy</text>
+<text x="958" y="50" class="meta" text-anchor="end">SOFTWARE ENGINEER</text>
+<text x="958" y="70" class="meta" text-anchor="end">MALTEPE UNIVERSITY ’26 · ISTANBUL</text>
+<line x1="2" y1="98" x2="958" y2="98" stroke="#d1d9e0"/>
+<text x="2" y="158" class="num">(1)</text>
+<text x="56" y="158" class="src">Türkçe</text>
+<text x="56" y="187" class="gl">Turkish</text>
+<text x="158" y="158" class="src">soru<tspan fill="#a0412a">-</tspan>lar<tspan fill="#a0412a">-</tspan>ı</text>
+<text x="158" y="187" class="gl">question<tspan fill="#a0412a">-</tspan><tspan class="sc">pl</tspan><tspan fill="#a0412a">-</tspan><tspan class="sc">acc</tspan></text>
+<text x="312" y="158" class="src">SQL<tspan fill="#a0412a">-</tspan>e</text>
+<text x="312" y="187" class="gl">SQL<tspan fill="#a0412a">-</tspan><tspan class="sc">dat</tspan></text>
+<text x="408" y="158" class="src">çevir<tspan fill="#a0412a">-</tspan>en</text>
+<text x="408" y="187" class="gl">translate<tspan fill="#a0412a">-</tspan><tspan class="sc">ptcp</tspan></text>
+<text x="547" y="158" class="src">sistem<tspan fill="#a0412a">-</tspan>ler</text>
+<text x="547" y="187" class="gl">system<tspan fill="#a0412a">-</tspan><tspan class="sc">pl</tspan></text>
+<text x="682" y="158" class="src">kur<tspan fill="#a0412a">-</tspan>uyor<tspan fill="#a0412a">-</tspan>um.</text>
+<text x="682" y="187" class="gl">build<tspan fill="#a0412a">-</tspan><tspan class="sc">prog</tspan><tspan fill="#a0412a">-</tspan><tspan class="sc">1sg</tspan></text>
+<text x="56" y="224" class="tr">‘I build systems that turn Turkish questions into SQL.’</text>
+</svg>

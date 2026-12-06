@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="44" viewBox="0 0 240 44" role="img" aria-label="Papers">
+<style>
+text { font-family: Georgia, Gelasio, Cambria, 'Times New Roman', serif; fill: #1f2328; }
+.name { font-size: 42px; }
+.meta { font-size: 13.5px; fill: #59636e; letter-spacing: 1.6px; }
+.num { font-size: 19px; fill: #59636e; }
+.src { font-size: 23px; font-style: italic; }
+.gl { font-size: 17px; }
+.sc { font-variant: small-caps; letter-spacing: .5px; }
+.tr { font-size: 18px; fill: #59636e; }
+.foot { font-size: 14px; fill: #59636e; }
+.foot .sc { fill: #1f2328; }
+.foot.big { font-size: 15.5px; }
+.head { font-size: 15px; letter-spacing: 2.6px; fill: #1f2328; }
+</style>
+<line x1="2" y1="9" x2="26" y2="9" stroke="#a0412a" stroke-width="1.5"/>
+<text x="2" y="30" class="head">PAPERS</text>
+</svg>
